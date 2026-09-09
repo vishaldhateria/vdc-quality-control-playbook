@@ -1,0 +1,15 @@
+{
+  "id": "coordination-baseline",
+  "rules": [
+    {
+      "category": "door",
+      "expected": 60,
+      "field": "fire_rating",
+      "id": "FIRE-001",
+      "operator": "gte",
+      "owner_role": "model_author",
+      "severity": "critical"
+    }
+  ],
+  "version": "1.0.0"
+}

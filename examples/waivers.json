@@ -1,0 +1,9 @@
+[
+  {
+    "approved_by": "quality_lead",
+    "expires_at": "2026-02-01T00:00:00Z",
+    "finding_id": "FIRE-001:EL-001",
+    "reason": "Synthetic coordination exception",
+    "status": "approved"
+  }
+]

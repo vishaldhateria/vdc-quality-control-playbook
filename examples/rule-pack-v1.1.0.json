@@ -1,0 +1,31 @@
+{
+  "id": "coordination-baseline",
+  "rules": [
+    {
+      "category": "door",
+      "expected": 60,
+      "field": "fire_rating",
+      "id": "FIRE-001",
+      "operator": "gte",
+      "owner_role": "model_author",
+      "severity": "critical"
+    },
+    {
+      "category": "duct",
+      "field": "system",
+      "id": "SYS-001",
+      "operator": "exists",
+      "owner_role": "trade_coordinator",
+      "severity": "major"
+    },
+    {
+      "category": "room",
+      "field": "department",
+      "id": "ROOM-001",
+      "operator": "exists",
+      "owner_role": "information_manager",
+      "severity": "minor"
+    }
+  ],
+  "version": "1.1.0"
+}

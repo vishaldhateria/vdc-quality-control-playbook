@@ -1,0 +1,19 @@
+[
+  {
+    "category": "door",
+    "id": "EL-001",
+    "properties": {
+      "fire_rating": 30
+    }
+  },
+  {
+    "category": "duct",
+    "id": "EL-002",
+    "properties": {}
+  },
+  {
+    "category": "room",
+    "id": "EL-003",
+    "properties": {}
+  }
+]

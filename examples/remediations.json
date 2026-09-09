@@ -1,0 +1,8 @@
+[
+  {
+    "evidence_ref": "synthetic://checks/EL-003",
+    "finding_id": "ROOM-001:EL-003",
+    "status": "verified",
+    "verified_by": "quality_lead"
+  }
+]
